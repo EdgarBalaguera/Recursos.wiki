@@ -3,5 +3,5 @@ Welcome to the Recursos wiki!
 ## Integrantes: 
 | Nombres      | Apellidos   |
 |...............|:..............:|
-|Edgar    | Balaguera       |
+| Edgar    | Balaguera       |
 | Pepito  | Perez           |
