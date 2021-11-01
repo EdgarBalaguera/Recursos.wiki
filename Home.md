@@ -4,4 +4,3 @@ Welcome to the Recursos wiki!
 | Nombres      | Apellidos   |
 |--------------|:-----------:|
 | Edgar    | Balaguera       |
-| Pepito  | Perez           |
