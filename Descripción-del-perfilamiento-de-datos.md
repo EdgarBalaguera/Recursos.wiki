@@ -1,0 +1,10 @@
+##  Resultados
+Al hacer una primera exploración y proceso de los datos en pyspark se encontraron los siguientes resultados:
+
+# archivo Vuelos:
+Este archivo esta compuesto por:
+1. 57599 filas y 13 columnas
+2. Las variables y el tipo de variable se muestran a continuación:
+   | variable  | Tipo de variable  |
+   |----------:|------------------:|
+   | año       |  Entero           |
