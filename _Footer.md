@@ -1,1 +1,0 @@
-[Resultado del análisis de los datos ](2.-Resultado-del-análisis-de-la-calidad-de-los-datos)
