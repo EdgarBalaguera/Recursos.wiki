@@ -4,7 +4,7 @@ AUTOR:
  
 | Nombres      | Apellidos   |
 |--------------|:-----------:|
-| Edgar    | Balaguera       |
+| Edgar    | Balaguera Ascencio       |
 
 Este trabajo se basa en el análisis hecho sobre pyspark, el cual se encuantra en el siguiente link:
 
