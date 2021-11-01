@@ -7,4 +7,8 @@ Este archivo esta compuesto por:
 2. Las variables y el tipo de variable se muestran a continuación:
    | variable  | Tipo de variable  |
    |----------:|------------------:|
-   | año       |  Entero           |
+   | año       |  Integer          |
+   | Mes       |  Integer          |
+   | Origen    |  String           |
+   | Destino   |  String           |
+   | Tipo_equipo| String          |
